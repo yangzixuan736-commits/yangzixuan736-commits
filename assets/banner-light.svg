@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="288" viewBox="0 0 1120 288" role="img" aria-labelledby="title desc">
+  <title id="title">木木_build</title>
+  <desc id="desc">ENGINEERING LAB — Embedded Systems · Software · Robotics. Decorative PCB traces and terminal prompt.</desc>
+  <defs>
+    <pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#DAE5EF" fill="none"/>
+    </pattern>
+    <linearGradient id="veil">
+      <stop stop-color="#F6F9FC"/>
+      <stop offset=".48" stop-color="#F6F9FC" stop-opacity=".88"/>
+      <stop offset=".84" stop-color="#F6F9FC" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#00796F" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#00796F" stop-opacity="0"/>
+    </radialGradient>
+    <g id="cross" fill="none" stroke-width="1.6">
+      <path d="M-6 0H6M0-6V6"/>
+    </g>
+    <g id="via" stroke-width="2.5" fill="#F6F9FC">
+      <circle r="5"/>
+    </g>
+    <path id="pins" stroke-width="5" d="M-42-60v-10m14 10v-10m14 10v-10m14 10v-10m14 10v-10m14 10v-10m14 10v-10"/>
+    <!-- Geometric lettering. Each 木 shares the same outline. -->
+    <path id="mu" d="M0 28H90M45 0V94M42 29Q30 58 2 78M48 29Q61 58 88 78"/>
+  </defs>
+
+  <rect width="1120" height="288" fill="#F6F9FC"/>
+  <rect width="1120" height="288" fill="url(#mesh)"/>
+  <rect width="1120" height="288" fill="url(#veil)"/>
+  <ellipse cx="864" cy="144" rx="254" ry="212" fill="url(#halo)"/>
+
+  <!-- Decorative routing, centered on the terminal. -->
+  <g transform="translate(864 144)" fill="none" stroke-linejoin="round">
+    <g stroke="#9BB6CD" stroke-width="2">
+      <path d="M-70-42h-32l-46-46h-32M-70-14h-58l-32-32h-16M-70 14h-34l-46 46h-28M-70 42h-18l-56 56h-14"/>
+      <path d="M70-42h49l42-42h107M70-14h114l24-24h60M70 14h56l52 52h90M70 42h24l58 58h74"/>
+      <path d="M-42-70v-14l-76-76M-14-70v-41l-49-49M14-70v-48l42-42M42-70v-14l48-48h42"/>
+      <path d="M-42 70v20l-70 70M-14 70v32l-58 58M14 70v42l48 48M42 70v16l74 74"/>
+      <use xlink:href="#via" x="-180" y="-88"/>
+      <use xlink:href="#via" x="-176" y="-46"/>
+      <use xlink:href="#via" x="-178" y="60"/>
+      <use xlink:href="#via" x="-158" y="98"/>
+      <use xlink:href="#via" x="226" y="100"/>
+      <use xlink:href="#via" x="132" y="-132"/>
+    </g>
+    <g stroke="#00796F" stroke-width="2.5">
+      <path d="M-70-28h-42l-34-34h-12M70 0h114l24 24h60M0 70v46"/>
+      <use xlink:href="#via" x="-158" y="-62"/>
+      <use xlink:href="#via" y="116"/>
+      <circle cx="184" r="4" fill="#00796F"/>
+    </g>
+    <g stroke="#125EAF" stroke-width="2.5">
+      <path d="M-70 0h-64l-24 24h-22M70-28h80l30-30h32M28-70v-20l30-30"/>
+      <use xlink:href="#via" x="-180" y="24"/>
+      <use xlink:href="#via" x="212" y="-58"/>
+      <circle cx="58" cy="-120" r="3" fill="#125EAF"/>
+    </g>
+    <g stroke="#54758E">
+      <use xlink:href="#cross" x="-96" y="-96"/>
+      <use xlink:href="#cross" x="96" y="-96"/>
+      <use xlink:href="#cross" x="-96" y="96"/>
+      <use xlink:href="#cross" x="96" y="96"/>
+      <use xlink:href="#pins"/>
+      <use xlink:href="#pins" transform="rotate(90)"/>
+      <use xlink:href="#pins" transform="rotate(180)"/>
+      <use xlink:href="#pins" transform="rotate(270)"/>
+    </g>
+    <path d="M-60-44l16-16H56q4 0 4 4V56q0 4-4 4H-56q-4 0-4-4Z" fill="#F9FDFF" stroke="#00796F" stroke-width="2"/>
+    <rect x="-48" y="-48" width="96" height="96" rx="5" stroke="#9BB6CD"/>
+    <circle cx="-36" cy="-36" r="3" fill="#125EAF"/>
+    <path d="M-25-15l17 15-17 15M1 17h26" stroke="#00796F" stroke-width="7" stroke-linecap="square"/>
+  </g>
+
+  <!-- Title block -->
+  <g fill="#00796F">
+    <path d="M58 59l10-20h7L65 59Zm14 0 10-20h7L79 59Z"/>
+    <text x="105" y="57" font-family="Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700" letter-spacing="4">ENGINEERING LAB</text>
+  </g>
+  <g transform="translate(60 91)" fill="none" stroke="#15283D" stroke-width="11" aria-label="木木_build">
+    <use xlink:href="#mu"/>
+    <use xlink:href="#mu" x="107"/>
+    <path stroke="#00796F" d="M211 89h53"/>
+    <g stroke-width="12">
+      <path d="M283 3V90M283 59c0-19 10-29 25-29s25 10 25 29-10 28-25 28-25-9-25-28Z"/>
+      <path d="M358 27v36q0 24 21 24c16 0 25-12 25-28M404 27v63"/>
+      <path d="M430 29h17v56m-20 0h40M482 9h17v62q0 14 14 14h7"/>
+      <path d="M588 3V90M588 59c0-19-10-29-25-29s-25 10-25 29 10 28 25 28 25-9 25-28Z"/>
+    </g>
+    <circle cx="447" cy="8" r="7.5" fill="#15283D" stroke="none"/>
+  </g>
+  <text x="58" y="244" fill="#364F69" font-family="Arial, 'Liberation Sans', sans-serif" font-size="28" letter-spacing=".5">Embedded Systems · Software · Robotics</text>
+</svg>
